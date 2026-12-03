@@ -1,11 +1,11 @@
 # begin
 
 # web-dlsite-ec2
-35.73.19.86   www.eisys-bcs.jp
-35.73.19.86   banner.eisys-bcs.jp
-104.18.4.137   login.dlsite.com
-57.180.219.252   play.dlsite.com
+54.92.8.200   www.eisys-bcs.jp
+54.92.8.200   banner.eisys-bcs.jp
+104.18.5.137   login.dlsite.com
+3.114.92.86   play.dlsite.com
 # web-yahoo
-124.83.190.252   s.yjtag.jp
+124.83.190.124   s.yjtag.jp
 
 # end
